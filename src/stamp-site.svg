@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 163 38" width="163" height="38" role="img" aria-label="COGNETHEUS.DEV"><title>COGNETHEUS.DEV</title><defs><pattern id="grain" width="48" height="48" patternUnits="userSpaceOnUse"><circle cx="20.82" cy="40.58" r="0.44" fill="#37241c" opacity="0.11"/><circle cx="8.18" cy="45.8" r="0.41" fill="#37241c" opacity="0.13"/><circle cx="39.01" cy="31.21" r="0.74" fill="#37241c" opacity="0.13"/><circle cx="9.65" cy="43.58" r="0.49" fill="#37241c" opacity="0.07"/><circle cx="35.89" cy="44.75" r="0.87" fill="#37241c" opacity="0.17"/><circle cx="3.42" cy="33.6" r="0.9" fill="#37241c" opacity="0.05"/><circle cx="9.6" cy="21.73" r="0.41" fill="#37241c" opacity="0.16"/><circle cx="45.02" cy="41.27" r="0.6" fill="#37241c" opacity="0.11"/><circle cx="23.34" cy="3.39" r="0.66" fill="#37241c" opacity="0.06"/><circle cx="43.87" cy="17.89" r="0.89" fill="#37241c" opacity="0.11"/><circle cx="27.48" cy="32.52" r="0.77" fill="#37241c" opacity="0.07"/><circle cx="2.28" cy="26.44" r="0.42" fill="#37241c" opacity="0.16"/><circle cx="35.58" cy="0.27" r="0.35" fill="#37241c" opacity="0.14"/><circle cx="32.58" cy="37.42" r="0.95" fill="#37241c" opacity="0.04"/><circle cx="30.47" cy="14.95" r="0.38" fill="#37241c" opacity="0.06"/><circle cx="8.13" cy="6.67" r="0.36" fill="#37241c" opacity="0.13"/><circle cx="32.31" cy="44.85" r="0.64" fill="#37241c" opacity="0.06"/><circle cx="0.4" cy="43.13" r="0.75" fill="#37241c" opacity="0.11"/><circle cx="40.66" cy="35.04" r="0.52" fill="#37241c" opacity="0.09"/><circle cx="14.05" cy="42.71" r="0.64" fill="#37241c" opacity="0.12"/><circle cx="42.52" cy="18.21" r="0.66" fill="#37241c" opacity="0.14"/><circle cx="27.95" cy="36.08" r="0.47" fill="#37241c" opacity="0.13"/></pattern></defs><style>
+/*@FONTS@*/
+.A{font-family:'Archivo',system-ui,sans-serif}
+.M{font-family:'MartianMono','SFMono-Regular',Consolas,monospace}
+.inkA,.inkB{mix-blend-mode:multiply}
+.reg{animation:reg .92s cubic-bezier(.17,.89,.26,1) both}
+.regA{animation:regA 1.02s cubic-bezier(.17,.89,.26,1) both}
+.up{animation:up .64s cubic-bezier(.2,.8,.2,1) both}
+.pop{animation:pop .40s cubic-bezier(.2,.9,.2,1) both;transform-box:fill-box;
+     transform-origin:center}
+.rise{animation:rise .68s cubic-bezier(.2,.86,.2,1) both;transform-box:fill-box;
+      transform-origin:center bottom}
+.grow{animation:grow .72s cubic-bezier(.2,.86,.2,1) both;transform-box:fill-box;
+      transform-origin:left center}
+.pen{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);
+     animation:pen .9s cubic-bezier(.3,.7,.2,1) both}
+.set{animation:set .5s steps(1) both}
+.cur{animation:cur 1.05s steps(1) infinite}
+@keyframes reg{from{transform:translate(-5px,3px)}}
+@keyframes regA{from{transform:translate(6px,-4px)}}
+@keyframes up{from{opacity:0;transform:translateY(7px)}}
+@keyframes pop{from{opacity:0;transform:scale(.35)}}
+@keyframes rise{from{transform:scaleY(0)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes pen{to{stroke-dashoffset:0}}
+@keyframes set{from{opacity:0}}
+@keyframes cur{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;stroke-dashoffset:0!important}
+}
+</style><rect width="163" height="38" fill="#f4f0e6"/><rect width="163" height="38" fill="url(#grain)"/><g transform="rotate(-1.2 81.5 19.0)"><rect x="2.5" y="2.5" width="158" height="33" rx="2.5" fill="#f4f0e6"/><g class="inkA"><rect x="2.5" y="2.5" width="158" height="33" rx="2.5" fill="none" stroke="#ff6c2f" stroke-width="2.2"/><rect x="5.9" y="5.9" width="151.2" height="26.2" rx="1.5" fill="none" stroke="#ff6c2f" stroke-width=".7" opacity=".7"/></g><text x="18" y="22.85" class="M" font-size="11" style="font-variation-settings:'wght' 700;letter-spacing:1.4px" fill="#37241c">COGNETHEUS.DEV</text></g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 81 38" width="81" height="38" role="img" aria-label="EMAIL"><title>EMAIL</title><defs><pattern id="grain" width="48" height="48" patternUnits="userSpaceOnUse"><circle cx="38.83" cy="7.68" r="0.42" fill="#37241c" opacity="0.15"/><circle cx="28.93" cy="2.77" r="0.47" fill="#37241c" opacity="0.05"/><circle cx="33.09" cy="40.21" r="0.5" fill="#37241c" opacity="0.12"/><circle cx="12.51" cy="13.23" r="0.46" fill="#37241c" opacity="0.11"/><circle cx="35.85" cy="15.32" r="0.42" fill="#37241c" opacity="0.15"/><circle cx="14.12" cy="27.96" r="0.72" fill="#37241c" opacity="0.13"/><circle cx="42.89" cy="7.64" r="0.62" fill="#37241c" opacity="0.13"/><circle cx="6.54" cy="16.62" r="0.45" fill="#37241c" opacity="0.14"/><circle cx="2.8" cy="18.09" r="0.9" fill="#37241c" opacity="0.16"/><circle cx="2.29" cy="35.95" r="0.79" fill="#37241c" opacity="0.16"/><circle cx="13.36" cy="12.02" r="0.73" fill="#37241c" opacity="0.11"/><circle cx="30.94" cy="12.89" r="0.73" fill="#37241c" opacity="0.13"/><circle cx="31.77" cy="23.21" r="0.68" fill="#37241c" opacity="0.05"/><circle cx="14.45" cy="25.6" r="0.93" fill="#37241c" opacity="0.05"/><circle cx="11.04" cy="35.98" r="0.66" fill="#37241c" opacity="0.04"/><circle cx="20.44" cy="26.55" r="0.75" fill="#37241c" opacity="0.09"/><circle cx="30.26" cy="29.21" r="0.6" fill="#37241c" opacity="0.09"/><circle cx="29.53" cy="15.57" r="0.7" fill="#37241c" opacity="0.05"/><circle cx="34.9" cy="38.43" r="0.36" fill="#37241c" opacity="0.15"/><circle cx="32.65" cy="38.9" r="0.49" fill="#37241c" opacity="0.1"/><circle cx="3.17" cy="43.87" r="0.91" fill="#37241c" opacity="0.06"/><circle cx="26.34" cy="14.28" r="0.77" fill="#37241c" opacity="0.07"/></pattern></defs><style>
+/*@FONTS@*/
+.A{font-family:'Archivo',system-ui,sans-serif}
+.M{font-family:'MartianMono','SFMono-Regular',Consolas,monospace}
+.inkA,.inkB{mix-blend-mode:multiply}
+.reg{animation:reg .92s cubic-bezier(.17,.89,.26,1) both}
+.regA{animation:regA 1.02s cubic-bezier(.17,.89,.26,1) both}
+.up{animation:up .64s cubic-bezier(.2,.8,.2,1) both}
+.pop{animation:pop .40s cubic-bezier(.2,.9,.2,1) both;transform-box:fill-box;
+     transform-origin:center}
+.rise{animation:rise .68s cubic-bezier(.2,.86,.2,1) both;transform-box:fill-box;
+      transform-origin:center bottom}
+.grow{animation:grow .72s cubic-bezier(.2,.86,.2,1) both;transform-box:fill-box;
+      transform-origin:left center}
+.pen{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);
+     animation:pen .9s cubic-bezier(.3,.7,.2,1) both}
+.set{animation:set .5s steps(1) both}
+.cur{animation:cur 1.05s steps(1) infinite}
+@keyframes reg{from{transform:translate(-5px,3px)}}
+@keyframes regA{from{transform:translate(6px,-4px)}}
+@keyframes up{from{opacity:0;transform:translateY(7px)}}
+@keyframes pop{from{opacity:0;transform:scale(.35)}}
+@keyframes rise{from{transform:scaleY(0)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes pen{to{stroke-dashoffset:0}}
+@keyframes set{from{opacity:0}}
+@keyframes cur{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;stroke-dashoffset:0!important}
+}
+</style><rect width="81" height="38" fill="#f4f0e6"/><rect width="81" height="38" fill="url(#grain)"/><g transform="rotate(1.1 40.5 19.0)"><rect x="2.5" y="2.5" width="76" height="33" rx="2.5" fill="#f4f0e6"/><g class="inkA"><rect x="2.5" y="2.5" width="76" height="33" rx="2.5" fill="none" stroke="#ff6c2f" stroke-width="2.2"/><rect x="5.9" y="5.9" width="69.2" height="26.2" rx="1.5" fill="none" stroke="#ff6c2f" stroke-width=".7" opacity=".7"/></g><text x="18" y="22.85" class="M" font-size="11" style="font-variation-settings:'wght' 700;letter-spacing:1.4px" fill="#37241c">EMAIL</text></g></svg>

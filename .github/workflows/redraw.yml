@@ -1,0 +1,55 @@
+# Re-ink the broadside.
+#
+# draw.py pulls the live figures and lays out the sheets; build.py subsets the
+# fonts into them. Whatever changed gets committed back.
+#
+# A note on the token. GITHUB_TOKEN cannot see private contributions, so with
+# it the sheet prints only the public share of the work -- roughly half. Add a
+# fine-grained PAT with read-only access to your profile (or a classic token
+# with read:user) as a repository secret named PROFILE_TOKEN and the figures
+# come out whole.
+name: Re-ink the broadside
+
+on:
+  schedule:
+    - cron: "10 2 * * *"   # 02:10 UTC, nightly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redraw
+  cancel-in-progress: false
+
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the press
+        run: pip install --quiet fonttools brotli
+
+      - name: Draw and press the sheets
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          python draw.py
+          python build.py
+
+      - name: Commit whatever the ink changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img src data.json NUMBERS.md
+          if git diff --cached --quiet; then
+            echo "nothing moved on the sheet today"
+          else
+            git commit -m "Re-ink the broadside ($(date -u +%Y-%m-%d))"
+            git push
+          fi

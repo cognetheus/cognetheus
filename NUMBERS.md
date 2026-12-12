@@ -1,6 +1,6 @@
 # The numbers on the sheet
 
-Re-inked 2026-12-11. Written by `draw.py`; do not edit by hand.
+Re-inked 2026-12-12. Written by `draw.py`; do not edit by hand.
 
 ## Signal, last twelve months
 
@@ -12,7 +12,7 @@ Re-inked 2026-12-11. Written by `draw.py`; do not edit by hand.
 | In private repositories | 338 |
 | Repositories | 8 |
 | Repositories contributed to | 8 |
-| Current streak | 7 days |
+| Current streak | 0 days |
 
 ## Contributions by month
 

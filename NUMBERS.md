@@ -1,6 +1,6 @@
 # The numbers on the sheet
 
-Re-inked 2027-01-01. Written by `draw.py`; do not edit by hand.
+Re-inked 2027-01-02. Written by `draw.py`; do not edit by hand.
 
 ## Signal, last twelve months
 
